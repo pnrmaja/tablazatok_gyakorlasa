@@ -1,0 +1,43 @@
+.article h2{
+    text-align: center;
+}
+
+.article td{
+    text-align: right;
+}
+.article table{
+    padding: 15px;
+    margin: 0 auto;
+}
+table{
+    border-collapse: collapse;
+    
+}
+table thead th {
+    background-color: lightblue;
+    height: 50px; 
+ 
+}
+table th{
+    padding: 2px;
+}
+table thead tr th{
+    padding: 3px ;
+    
+}
+table tr {
+    border-bottom: 1px solid black;
+}
+.tabla-contener {
+    max-width: 600px;
+    overflow-x: auto;      /* vízszintes görgetés */
+}
+
+@media screen and (max-width: 950px) {
+ .tabla-contener {
+    max-width: 400px;
+    overflow-x: auto;     /* vízszintes görgetés */
+    margin: auto;
+}
+}
+
